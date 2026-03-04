@@ -4,3 +4,9 @@ venv/
 .env 
 *.pkl 
 dataset/raw/ 
+__pycache__/ 
+*.pyc 
+venv/ 
+.env 
+*.pkl 
+dataset/raw/ 
